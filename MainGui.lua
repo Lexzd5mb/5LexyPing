@@ -12,7 +12,7 @@ local Player = Players.LocalPlayer
 --================ CONFIGURATION ==================
 
 local CONFIG = {
-    LogoID = "rbxassetid://0", -- GANTI ID LOGO
+    LogoID = "rbxassetid://100557003487047", -- GANTI ID LOGO
 
     BackgroundColor = Color3.fromRGB(15, 15, 20),
     BackgroundTransparency = 0.15,
